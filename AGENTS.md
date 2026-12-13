@@ -8,12 +8,12 @@ Use **Bun** as the package manager for this project.
 
 ## Development Commands
 
-| Command | Purpose |
-|---------|---------|
-| `bun dev` | Start development server |
-| `bun run build` | Production build (includes type checking) |
-| `bun run deploy` | Deploy to Cloudflare |
-| `bun run check` | Format & lint with Biome |
+| Command          | Purpose                                   |
+| ---------------- | ----------------------------------------- |
+| `bun dev`        | Start development server                  |
+| `bun run build`  | Production build (includes type checking) |
+| `bun run deploy` | Deploy to Cloudflare                      |
+| `bun run check`  | Format & lint with Biome                  |
 
 ## Architecture Overview
 
@@ -35,12 +35,14 @@ Use **Bun** as the package manager for this project.
 The markdown processing in `src/lib/markdown.ts` uses:
 
 **Remark plugins:**
+
 - GFM (GitHub Flavored Markdown)
 - Math expressions
 - YouTube embeds
 - Link cards
 
 **Rehype plugins:**
+
 - Code highlighting (Expressive Code)
 - KaTeX for math rendering
 - TOC generation

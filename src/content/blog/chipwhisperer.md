@@ -1,7 +1,8 @@
 ---
+
 title: ChipWhispererの使い方
 pubDate: 2022-11-13
-updDate: 
+updDate:
 isUnlisted: false
 category: tech
 tags: ["セキュリティ"]
@@ -9,7 +10,7 @@ showToc: false
 ---
 
 ChipWhispererの日本語の情報が全然なかったので書きました。  
-動作確認環境はWindows11(21H2)で、ChipWhispererのバージョンは5.6.1です。  
+動作確認環境はWindows11(21H2)で、ChipWhispererのバージョンは5.6.1です。
 
 ---
 
@@ -19,7 +20,7 @@ ChipWhispererの日本語の情報が全然なかったので書きました。
 電力差分解析とはサイドチャネル攻撃の1種で、暗号処理中の電力消費の違いから秘密鍵を推定する攻撃です。  
 今回はシミュレーションでサイドチャネル攻撃を行いますが、
 [公式サイト](https://www.newae.com/chipwhisperer)
-ではサイドチャネル攻撃のためのハードウェアの販売もされています。  
+ではサイドチャネル攻撃のためのハードウェアの販売もされています。
 
 ## インストール
 
@@ -28,17 +29,17 @@ Windowsの場合は
 のAssetsからインストーラーをダウンロードします。  
 MacやLinuxの場合は、
 [公式のインストールガイド](https://chipwhisperer.readthedocs.io/en/latest/index.html#install)
-を参照してインストールしてください。  
+を参照してインストールしてください。
 
 ## 使い方
 
 起動すると自動的にJupyter Notebookが起動します。  
 jupyter → coursesと進むとfault101やsca101といったディレクトリがあります。  
-scaから始まっているディレクトリが電力差分解析のやつです。  
+scaから始まっているディレクトリが電力差分解析のやつです。
 
 ## SCA101
 
-READMEから引っ張ってきた内容です。  
+READMEから引っ張ってきた内容です。
 
 ```txt
 SCA101: Introduction to Power Analysis Attacks
@@ -66,16 +67,16 @@ sca101の中に
 の3つのファイルがあります。  
 今回はソフトウェアによるシミュレーションで試すので、MAINとSIMULATEDの2つを開きます。  
 SIMULATEDのセルに書いてあるソースコードを全てコピーした後、MAINの１つ目のセルに上書きしてペーストします。  
-上にある```▶Run```か```Ctrl + Enter```でコードのセルを実行して、```OK to continue!```が出てくれば成功です。  
+上にある`▶Run`か`Ctrl + Enter`でコードのセルを実行して、`OK to continue!`が出てくれば成功です。  
 出てこない場合はソースコードのコピペをミスっているか、環境壊れているかもです。  
 後はセルを順番に実行していくだけで
 ![ChipWhisperer_21A](https://img.yashikota.com/blog/chipwhisperer/ChipWhisperer_21A.avif)
-このような波形が得られます。  
+このような波形が得られます。
 
 ## Lab 2_1B
 
 先ほどと同じくSIMULATEDのソースコードをMAINにコピペして実行します。  
-ここからは単にセルを実行するだけではダメで、各セルのSTART SOLUTIONからEND SOLUTIONの間に解答を記述する必要があります。  
+ここからは単にセルを実行するだけではダメで、各セルのSTART SOLUTIONからEND SOLUTIONの間に解答を記述する必要があります。
 
 ```python
 # ###################
@@ -87,12 +88,12 @@ SIMULATEDのセルに書いてあるソースコードを全てコピーした�
 # ###################
 ```
 
-ちなみに解答は```SOLN_Lab 2_1B - Power Analysis for Password Bypass.ipynb```というファイルに書いてあります。  
-残りのLabも同じように進めていけば大丈夫です。  
+ちなみに解答は`SOLN_Lab 2_1B - Power Analysis for Password Bypass.ipynb`というファイルに書いてあります。  
+残りのLabも同じように進めていけば大丈夫です。
 
 ## SCA201
 
-READMEから引っ張ってきた内容です。  
+READMEから引っ張ってきた内容です。
 
 ```txt
 SCA201: Power Analysis Attacks on AES Implementations
@@ -106,11 +107,11 @@ Lab 3-1A: AES-256 Bootloader Attack
 Lab 3-B: AES-256 Bootloader with Reverse Engineering using Power Analysis
 ```
 
-AESの秘密鍵を推定する攻撃です。  
+AESの秘密鍵を推定する攻撃です。
 
 ---
 
 ## おわりに
 
 サイドチャネル攻撃という言葉は知っていても実際にどんな攻撃を行うのか、攻撃の過程はどうなっているのかなど実際に手を動かしてやってみないと分からないことが学べて面白いと思います！  
-無料で使うことができるので、是非やってみてください！  
+無料で使うことができるので、是非やってみてください！

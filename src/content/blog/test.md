@@ -1,4 +1,5 @@
 ---
+
 title: "test"
 pubDate: 2023-12-29
 updDate: 2025-05-28
@@ -78,8 +79,11 @@ https://ja.wikipedia.org/wiki/UNIX%E5%93%B2%E5%AD%A6
 ```
 
 # 見出し1
+
 ## 見出し2
+
 ### 見出し3
+
 #### 見出し4
 
 ## リスト
@@ -115,7 +119,7 @@ https://ja.wikipedia.org/wiki/UNIX%E5%93%B2%E5%AD%A6
 ## キャプションをつける
 
 ![alt](https://storage.googleapis.com/zenn-user-upload/gxnwu3br83nsbqs873uibiy6fd43#350px)
-*caption text*
+_caption text_
 
 ## テーブル
 
@@ -128,16 +132,16 @@ https://ja.wikipedia.org/wiki/UNIX%E5%93%B2%E5%AD%A6
 
 ```javascript title="foo.js"
 const foo = () => {
-    console.log("foo");
+  console.log("foo");
 };
 ```
 
 ```javascript title="foo.js" mark={5} ins={8} "テキスト"
 const foo = () => {
-    // コード中の「テキスト」という文字列を強調
-    console.log("テキスト");
-    console.log("テキスト");
-    // この行だけ強調
+  // コード中の「テキスト」という文字列を強調
+  console.log("テキスト");
+  console.log("テキスト");
+  // この行だけ強調
 };
 ```
 
