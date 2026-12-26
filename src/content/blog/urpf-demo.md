@@ -1,6 +1,6 @@
 ---
 
-title: Unicasat Reverse Path ForwardingでDDoS緩和の実証実験
+title: Unicast Reverse Path ForwardingでDDoS緩和の実証実験
 pubDate: 2024-04-14
 updDate:
 isUnlisted: false
